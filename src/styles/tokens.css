@@ -1,0 +1,130 @@
+:root,
+[data-theme='dark'] {
+  color-scheme: dark;
+
+  /* Core Luxury Midnight Navy & Champagne Gold Palette */
+  --bg-base: #101820;
+  --bg-section-alt: #151f29;
+  --bg-elevated: #263746;
+  --bg-surface: #1b2834;
+  --bg-surface-hover: #2d4051;
+  --bg-code: #0b1118;
+  --bg-footer: #0b1118;
+  --bg-header: rgba(11, 17, 24, 0.94);
+  --bg-drawer: #0b1118;
+  --bg-backdrop: rgba(8, 13, 18, 0.82);
+  --grid-line: rgba(57, 73, 86, 0.24);
+
+  /* Text Hierarchy */
+  --text-primary: #f5f1e8;
+  --text-secondary: #a7b0b8;
+  --text-muted: #8b96a0;
+
+  /* Champagne Gold Accents */
+  --accent-primary: #c6a76a;
+  --accent-hover: #dfc58e;
+  --accent-text: #c6a76a;
+  --accent-text-hover: #dfc58e;
+  --accent-tint: rgba(198, 167, 106, 0.1);
+  --accent-tint-strong: rgba(198, 167, 106, 0.18);
+  --btn-primary-text: #101820;
+
+  /* Dedicated Dark Terminal Card Tokens (consistent across themes) */
+  --panel-bg: #0b1118;
+  --panel-header: #263746;
+  --panel-footer: rgba(38, 55, 70, 0.42);
+  --panel-text: #f5f1e8;
+  --panel-secondary: #a7b0b8;
+  --panel-muted: #8b96a0;
+  --panel-border: #394956;
+
+  /* Borders & Hairlines */
+  --border-subtle: #394956;
+  --border-medium: #495d6d;
+  --border-gold-subtle: rgba(198, 167, 106, 0.28);
+  --border-accent: #c6a76a;
+
+  /* Semantic Status Colors */
+  --status-danger: #e58e8e;
+  --status-danger-bg: rgba(229, 142, 142, 0.1);
+
+  /* Shadows */
+  --shadow-card: 0 10px 28px rgba(5, 9, 14, 0.38);
+  --shadow-card-hover: 0 16px 36px rgba(5, 9, 14, 0.52);
+  --shadow-modal: 0 24px 64px rgba(4, 7, 12, 0.78);
+
+  /* Typography */
+  --font-display: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* Radii */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-full: 9999px;
+
+  /* Layout */
+  --container-max: 1120px;
+  --nav-height: 74px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-fast: 180ms var(--ease-out);
+  --transition-base: 260ms var(--ease-out);
+}
+
+[data-theme='light'] {
+  color-scheme: light;
+
+  /* Luxury Warm Ivory & Midnight Navy Light Mode */
+  --bg-base: #f5f1e8;
+  --bg-section-alt: #ece5d7;
+  --bg-elevated: #ffffff;
+  --bg-surface: #f7f3eb;
+  --bg-surface-hover: #fbf8f2;
+  --bg-code: #f1eadc;
+  --bg-footer: #eae2d2;
+  --bg-header: rgba(245, 241, 232, 0.94);
+  --bg-drawer: #f5f1e8;
+  --bg-backdrop: rgba(16, 24, 32, 0.55);
+  --grid-line: rgba(139, 107, 46, 0.08);
+
+  /* Text Hierarchy */
+  --text-primary: #101820;
+  --text-secondary: #435362;
+  --text-muted: #5d6e7d;
+
+  /* Burnished & Champagne Gold Accents */
+  --accent-primary: #c6a76a;
+  --accent-hover: #dfc58e;
+  --accent-text: #8a692d;
+  --accent-text-hover: #6d521f;
+  --accent-tint: rgba(198, 167, 106, 0.14);
+  --accent-tint-strong: rgba(198, 167, 106, 0.24);
+  --btn-primary-text: #101820;
+
+  /* Dark Terminal Card Stays High-Contrast Luxury Slate */
+  --panel-bg: #101820;
+  --panel-header: #1d2b38;
+  --panel-footer: #16222d;
+  --panel-text: #f5f1e8;
+  --panel-secondary: #a7b0b8;
+  --panel-muted: #8b96a0;
+  --panel-border: #394956;
+
+  /* Borders & Hairlines */
+  --border-subtle: #d8cebc;
+  --border-medium: #c5b8a1;
+  --border-gold-subtle: rgba(138, 105, 45, 0.34);
+  --border-accent: #a68545;
+
+  /* Semantic Status Colors */
+  --status-danger: #b43c3c;
+  --status-danger-bg: rgba(180, 60, 60, 0.09);
+
+  /* Shadows */
+  --shadow-card: 0 10px 26px rgba(16, 24, 32, 0.07);
+  --shadow-card-hover: 0 16px 34px rgba(16, 24, 32, 0.12);
+  --shadow-modal: 0 24px 60px rgba(16, 24, 32, 0.24);
+}
